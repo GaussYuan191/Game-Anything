@@ -291,6 +291,8 @@ Game-Anything 装在你的 AI 编程助手里，[快速上手](#快速上手)列
 npx --yes game-anything@latest init
 ```
 
+> **Windows PowerShell：** 如果运行 `npx` 时提示无法加载 `npx.ps1`，可以改用 `npx.cmd --yes game-anything@latest init`，无需修改 PowerShell 的脚本执行策略。
+
 在编程助手中打开这个目录，直接说想用 Native 还是 Guided 做什么游戏。要查看安装状态，在工作区运行 `npx --no-install ga doctor --require-browser`。原有的 `ga init <目录>` 仍用于从模板创建游戏。
 
 安装器会下载 CLI 依赖、无头 Chromium、音频工具、Gymnasium 和 FFmpeg。它会优先使用现有的 `uv`，在支持的平台上也能下载并校验 `uv`，按需准备 Python 3.12。请将 `.ga-tmp/` 和 `node_modules/` 留在本机。已有的工作区指令会保留，安装中断后可重复运行同一条命令。也可以用 `npx --yes game-anything@latest setup my-game-studio` 指定工作区目录。
